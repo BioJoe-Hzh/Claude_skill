@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/
+*.egg-info/
+.venv/
+venv/
+
+# User data that should never be committed
+*.gff3.gz
+*.csv.gz
+*.xlsx
+*.bed
+lit_cache.json
+classified_genes.json
+gene_priorities*.json
